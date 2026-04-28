@@ -1,0 +1,93 @@
+The wind off the Caspian Sea carried the distinct scent of salt and sulphur, settling over the city of Baku in a thin, invisible film. Thomas stood at the window of his rented apartment in the Port Baku complex, watching the traffic unspool along the Neftchilar Avenue. Down below, the grey water chopped against the concrete promenade.
+
+He was here for the offshore installations, the deep-water rigs that sat like steel islands on the horizon. His job was to ensure the systems operated without failure. He was an engineer of structures and flows, of pressures and tolerances. Baku was simply another node in a long career of nodes—a place with specific parameters, requiring specific protocols.
+
+On his third day, the local operations manager, a heavy-set man named Rauf, suggested hiring an administrative assistant. "Someone to handle the permits, the translation, the local procurement," Rauf had said, tapping a pen against his desk. "It smooths things over."
+
+Thomas had agreed. It was efficient.
+
+The interviews took place in a glass-walled meeting room at the regional office. There were four candidates. The first three were young, polished, speaking rapid, heavily accented English and presenting flawless, laminated CVs. They were eager, leaning forward in their chairs.
+
+The fourth was Elena.
+
+She sat with her hands folded in her lap, her posture rigid. She wore a dark blue dress, slightly frayed at the cuffs, and sensible, scuffed black heels. Her hair was pulled back tightly. Her English was adequate, though hesitant. She did not smile to fill the silences.
+
+"You have experience with logistics?" Thomas asked, glancing at the single sheet of paper she had provided. It was sparse, printed on cheap, thin paper.
+
+"Yes," she said. Her voice was quiet. "I organise things."
+
+He noticed she was older than the others, perhaps in her late thirties. Her surname on the paper ended in '-ova', marking her out in a city that had spent two decades reclaiming its Turkic roots. She did not have the easy confidence of the ethnic Azeri candidates. She sat as if expecting to be dismissed.
+
+"The work requires precision," Thomas said, setting the paper down. "Tracking equipment manifests, filing government permits. Mistakes cause delays. Delays cost money."
+
+"I understand," Elena said. She did not offer elaborate promises. She simply looked at him, her pale eyes steady, conveying a dull, persistent necessity.
+
+Thomas hired her. Rauf raised an eyebrow when he saw the paperwork. "She is Russian," Rauf noted, signing the form. "They are... well. It is your choice."
+
+Thomas did not ask what Rauf meant. It was not relevant to the workflow.
+
+Elena started the next morning. Her desk was situated just outside Thomas's office. He provided her with the standard operating procedures, a laptop, and a list of immediate tasks: reconciling the transport logs for the previous month, and submitting the renewal forms for the rig access passes.
+
+By the end of the week, Thomas noticed the first discrepancies.
+
+He was reviewing the transport logs on his screen. The numbers for the casing deliveries did not align with the invoices. He walked out of his office. Elena was staring at her screen, her brow furrowed.
+
+"Elena," Thomas said.
+
+She started slightly, turning toward him. "Yes, Mr. Thomas."
+
+"The casing logs," he said, pointing to his own screen through the open door. "The tonnage is mismatched."
+
+She stood up, smoothing her skirt, and walked into his office. She looked at the screen. Her breathing was shallow. "I copied the numbers from the driver's slips," she said.
+
+"The slips are in kilograms. The spreadsheet requires metric tonnes," Thomas explained, his tone even. "It needs a conversion."
+
+"I see," she said. She did not apologize. She simply stared at the numbers as if they were a hostile force. "I will fix it."
+
+She returned to her desk. Over the next hour, Thomas heard the click of her mouse, the hesitant tapping of keys. When she sent the file back, it was still wrong. She had divided by the wrong factor.
+
+Thomas looked at the error. He did not call her back in. He highlighted the column, applied the correct formula, and saved the file. It took him forty seconds. Confronting her would take ten minutes, involve discomfort, and likely yield the same result.
+
+It was a functional solution. The system was restored.
+
+The pattern established itself quietly. Elena would attempt a task; Thomas would review it, find the minor fractures in her logic or execution, and silently repair them before submitting the final documents to management. He rewrote her emails to the procurement vendors. He corrected the formatting on the permit applications.
+
+He did not view this as a burden. He viewed it as calibration. She handled the physical reality—answering the phone, receiving couriers, making the coffee—and he maintained the structural integrity of the work.
+
+They fell into a rhythm. Every morning, she arrived exactly at eight. She would place a cup of black coffee on his desk.
+
+"Good morning," she would say.
+
+"Morning, Elena," he would reply, without looking up from his monitors.
+
+She was a quiet presence. She did not chatter. When the office became loud with the arguments of the local engineers, she shrank slightly into her chair, her eyes fixed on her screen. Thomas noticed that the others rarely spoke to her, and when they did, it was in curt, rapid Russian, a language he did not understand but could parse for tone. The tone was always dismissive.
+
+One afternoon, the air conditioning in the building failed. The heat of the Baku summer pressed against the glass. Thomas emerged from his office to find Elena wiping her forehead with a paper towel.
+
+"It is broken," she said, gesturing to the vent.
+
+"I have called maintenance," Thomas said.
+
+They stood in the silent, stifling office. The others had gone to the canteen.
+
+"You are from England," Elena said suddenly. It was the first personal observation she had made.
+
+"Yes. London, originally. Though I haven't lived there in a long time."
+
+"You travel for the oil."
+
+"I travel for the work," Thomas corrected mildly.
+
+She nodded, looking out the window at the distant rigs. "It is good to move," she said. "To not be stuck."
+
+She turned back to her desk. Her screen displayed a spreadsheet Thomas knew was riddled with formatting errors. He would fix it after she left for the day. He watched her for a moment, observing the tense set of her shoulders, the frayed edge of her cuff.
+
+"Leave the permit forms on my desk," Thomas said. "I will finalise them tonight."
+
+"I can do them," she said quickly, her voice tight. "I am trying to understand the system."
+
+"It's fine," he said. "I have time."
+
+She looked at him, and for a fraction of a second, the dull necessity in her eyes shifted into something else. Relief, perhaps. Or recognition. She placed the file on his desk and nodded.
+
+When she left, the office was empty. Thomas opened her files. He corrected the margins. He updated the formulas. He saved the documents. The system held. He locked the office and walked out into the evening heat, the smell of sulphur still thick in the air.

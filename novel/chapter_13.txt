@@ -1,0 +1,73 @@
+The containment strategy became Thomas’s primary secondary occupation.
+
+In the tight quarters of the compound, privacy was a commodity measured in minutes. He learned to synchronize his interactions with the Baku system to Sarah's schedule. When she was on conference calls with London, he would process the wire transfers. When she was at the compound gym, he would read Elena's messages.
+
+The physical confinement intensified the psychological split.
+
+One evening, a mortar shell landed outside the compound's perimeter wire. The alarm sirens wailed, a high-pitched, mechanical shriek. The protocol required everyone to move to the reinforced bunkers in the center of the housing blocks.
+
+Thomas and Sarah sat on the hard concrete benches in the bunker, the air thick with the smell of dust and nervous sweat from the other expats. The heavy steel door was sealed shut.
+
+Sarah leaned against him, her hand gripping his knee. "I hate this," she whispered.
+
+"It hit outside the wire," Thomas said calmly. "It's performative. They don't have the targeting capability to hit the compound directly."
+
+He analyzed the trajectory and the payload in his mind, reducing the threat to physics.
+
+As they waited for the all-clear, Thomas felt his phone vibrate in his pocket. It was the specific rhythm he had assigned to the secure messaging app.
+
+He did not take the phone out. He sat still, Sarah leaning against him.
+
+The vibration stopped, then started again. A second message.
+
+He waited until Sarah engaged in conversation with the compound manager sitting next to them. Slowly, he slid his hand into his pocket and angled the screen away from her line of sight.
+
+*Thomas. The landlord changed the locks. He says the bank rejected the transfer.*
+
+*We are outside. Anya is cold.*
+
+Thomas stared at the screen in the dim emergency lighting of the bunker. The banking error was a systemic failure. He had authorized the transfer three days ago.
+
+He could not fix it from here. He could not make a call, he could not log into the banking portal without a stable VPN connection, and he could not leave the bunker.
+
+He was paralyzed by the intersection of his two realities. He was physically trapped with his wife under mortar fire, while simultaneously, thousands of miles away, the stability he had constructed was collapsing, leaving Elena and Anya locked out in the Baku winter.
+
+He typed a one-handed reply, his thumb moving blindly over the screen.
+
+*Bank error. I cannot fix it right now. Go to a hotel. I will reimburse.*
+
+*We do not have the cash for a hotel,* the reply came back instantly.
+
+Thomas closed his eyes. The mechanism was entirely broken. He had built a system dependent on continuous, flawless capital flow, and he had failed to build in a redundancy for a banking glitch.
+
+"Are you alright?" Sarah asked, turning back to him.
+
+Thomas slipped the phone back into his pocket. "Fine. Just tired."
+
+"They should sound the all-clear soon," she said, squeezing his knee again.
+
+They remained in the bunker for another hour. Thomas sat in absolute silence. He was not worried about the mortars. He was calculating the exact temperature in Baku, visualizing the dark street outside the apartment block, the heavy bags, the specific texture of Elena's panic.
+
+When the sirens finally ceased and the heavy doors were pushed open, Thomas did not go back to their modular house with Sarah.
+
+"I need to check the servers at the operations center," he told her. "The power fluctuation might have disrupted the monitoring relays."
+
+"Don't be long," she said, heading toward their block.
+
+He walked quickly to the ops center, swiping his access card. The room was cool, filled with the hum of server racks. It was empty.
+
+He sat at a terminal, bypassing the company firewall to access his personal banking portal. He found the error—a new security protocol flagged the transfer because he was logging in from an Iraqi IP address, despite the VPN. The system had interpreted the movement of funds as suspicious.
+
+He initiated an immediate, high-priority chat with the bank's fraud department. It took forty minutes of answering security questions to clear the block. He then initiated a new, expedited transfer, adding a substantial sum to cover the immediate crisis.
+
+He messaged Elena.
+
+*The block is cleared. Go to the ATM. Withdraw the maximum. Find a hotel.*
+
+He waited in the cold server room for twenty minutes.
+
+*Got it. We are in a taxi. Thank you, Thomas.*
+
+He logged out. The crisis was averted, but the vulnerability of the system had been exposed. The distance, which had once been a buffer, was now a liability. He was trying to operate a delicate mechanism with clumsy, remote tools, while balancing on the edge of his own reality.
+
+He walked back to the modular house. Sarah was already asleep. He undressed quietly and got into bed, staring at the ceiling, the hum of the compound generators outside merging with the hum of the servers still echoing in his head. The structure was holding, but the stress fractures were beginning to show.
