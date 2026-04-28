@@ -1,71 +1,43 @@
-The security situation in southern Iraq deteriorated sharply in the spring. The company deemed the Dubai commute too risky due to regional airspace closures. Thomas was required to relocate fully to the heavily fortified compound near the Majnoon field.
+The security situation in southern Iraq deteriorated. Thomas was relocated to the fortified compound near Majnoon. Sarah joined him.
 
-Sarah, citing the need for proximity and the completion of her current consulting contract, decided to join him.
+The compound was a bubble of western infrastructure surrounded by blast walls. Sarah quickly integrated, managing her remote work and the expat social committee.
 
-The compound was a self-contained anomaly—a bubble of western infrastructure surrounded by concrete blast walls, razor wire, and the vast, arid expanse of the Iraqi desert. It had a gym, a chlorinated swimming pool, and a dining hall that served flown-in steaks on Thursdays.
+Thomas found the confinement claustrophobic. The physical boundaries were absolute.
 
-They were assigned a small, prefabricated modular house. It was utilitarian but comfortable. Sarah quickly established a routine, organizing her remote work and managing the compound's small expat social committee.
+He was reviewing schematics when Sarah walked in.
 
-Thomas found the confinement claustrophobic. In Dubai, he had the space of the city to compartmentalize his life. Here, the boundaries were physical and absolute.
+"The Wi-Fi keeps dropping," she said. "I need to upload these reports."
 
-He was sitting at the small desk in their bedroom, reviewing engineering schematics, when Sarah walked in.
+"Use my laptop," Thomas said. He had not closed his email client.
 
-"The Wi-Fi in the living room keeps dropping," she said, leaning against the doorframe. "I need to upload these compliance reports to London."
-
-"Use the hardline connection on my laptop," Thomas said, gesturing to the machine. "I'm finished with the network for now."
-
-He stood up, pushing the chair back. He had not closed his email client.
-
-Sarah sat down. She plugged her encrypted drive into the USB port. As she waited for the transfer to initiate, she glanced at the screen.
-
-Thomas was standing near the window, looking out at the glaring white sunlight hitting the dust-covered SUVs parked outside.
-
-"Who is Elena?" Sarah asked.
-
-Her tone was casual, entirely devoid of suspicion. She was merely reading a name on a screen.
-
-Thomas turned slowly. He looked at the laptop. An email notification had popped up in the corner of the screen, bypassing the spam filter he usually relied on to segregate the Baku correspondence.
+Sarah plugged in her drive. An email notification popped up.
 
 *Subject: Anya's university fees - Update*
 
-The system was exposed.
+"Who is Olesya?" Sarah asked, her tone casual.
 
-"An old contact," Thomas said. His voice remained perfectly level, betraying nothing. He walked over to the desk. "From the Baku project years ago."
+Thomas turned slowly. The system was exposed.
 
-"Oh," Sarah said, clicking her own upload window into focus. "She's asking about university fees? Are you still advising her or something?"
+"An old contact," Thomas said evenly. "From the Baku project. She handles local administrative overflow."
 
-Thomas reached over and dismissed the notification. "Something like that. She handles some local administrative overflow for the old office. I occasionally consult on the logistical costs."
+"She's asking about university fees?"
 
-It was a plausible lie, constructed instantly from the vocabulary of their shared corporate life.
+"I occasionally consult on the logistical costs."
 
-"Hmm," Sarah said, focused on her progress bar. "Well, tell her to route the requests through the proper HR channels. You shouldn't be handling operational expenses from your personal account."
+"Tell her to route the requests through HR," Sarah said, focusing on her upload.
 
-"I don't," Thomas said smoothly. "It's just an advisory correspondence."
+"I don't handle operational expenses from my personal account," Thomas lied smoothly.
 
-"Right. Okay, the upload is done." She pulled her drive and stood up. "Dinner at the mess hall in twenty minutes?"
+"Right. Upload is done." She left the room.
 
-"I'll meet you there."
+Thomas opened the email.
 
-She left the room. Thomas sat down in the chair she had vacated. He opened the email.
+*Thomas. The university is demanding the next semester's tuition upfront. The amount is higher than usual. I am sorry to ask.*
 
-*Thomas. The university is demanding the next semester's tuition upfront due to currency fluctuations. The amount is higher than usual. I am sorry to ask.*
+He replied quickly. *Understood. I will adjust the transfer. Do not email this address again. Use the secure messaging app.*
 
-He read the email, but his mind was running a rapid risk assessment. The physical proximity of Sarah within the compound meant the separation between his lives was no longer guaranteed by geography. The digital boundary had just been breached.
+He deleted the email. He had to compress the system. He moved the financial transactions to a VPN app on his phone.
 
-He replied to Elena quickly.
+When he joined Sarah in the mess hall, she was discussing her next trip to London. She occupied the role Olesya desired—the wife, the partner—but she did not embody the domesticity of it. She was independent, mobile.
 
-*Understood. I will adjust the transfer. Do not email this address again. Use the secure messaging app we discussed.*
-
-He hit send. He then permanently deleted the email from his inbox and cleared the cache.
-
-He had to compress the system. He could no longer rely on the passive security of distance. He began moving the financial transactions from his laptop to his phone, utilizing a VPN app that he kept hidden in a secondary folder. He disabled all notifications for the banking app and the secure messenger.
-
-When he joined Sarah in the mess hall later that evening, the air conditioning was humming aggressively, drowning out the ambient noise of the compound. They ate their flown-in chicken and discussed the logistics of Sarah's next consulting trip to London.
-
-"I think I'll go next month," she said, cutting her meat precisely. "The heat here is getting oppressive."
-
-"It's a good idea," Thomas agreed. "I'll arrange the security detail for the drive to the airport."
-
-He looked at her across the plastic table. She was his partner, his equal in every measurable metric. Yet, as she outlined her travel itinerary, his mind was calculating the exchange rate for the Azerbaijani manat, ensuring the university fees would clear before the deadline.
-
-He was managing two entirely separate realities, and the walls between them were getting thinner. He did not feel guilt. He felt the cold, analytical pressure of a complex engineering problem. The system required more robust containment protocols.
+Thomas looked at her. He was managing two entirely separate realities. He believed he was providing equally for both, maintaining the structure of his marriage and the survival of Olesya. But the proximity within the compound was thinning the walls between them. The system required more robust containment protocols.

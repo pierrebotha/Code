@@ -1,73 +1,35 @@
-The rhythm settled deeply into Thomas’s routine. The rig, the office, the silent corrections, the coffee. The winter over the Caspian was brutal, grey and unrelenting, stripping the city of its summer gloss.
+The winter over the Caspian was brutal. Inside the office, Olesya’s presence was a necessary hum against Thomas's concentration.
 
-Inside the office, the heating clanked and hummed. Elena’s presence became background noise to Thomas’s concentration, but it was a necessary noise. He knew the sound of her typing—hesitant, two-fingered pecking—and the soft slide of her filing cabinet drawer.
+Proximity breeds intimacy through the observation of microscopic habits. Thomas knew Olesya took exactly three steps to cross from her desk to his door. He knew she drank water only in the early afternoon.
 
-Proximity breeds a specific kind of intimacy. It is not built on shared secrets or grand declarations, but on the observation of microscopic habits. Thomas knew Elena took exactly three steps to cross from her desk to his door. He knew she drank water only in the early afternoon, never in the morning. He knew the precise way she would sigh—a brief, sharp exhalation—when a software program froze.
+Late one Thursday evening, Thomas was reviewing a structural integrity report. He heard the scrape of a chair. Olesya was still at her desk, manually entering serial numbers into a spreadsheet.
 
-He did not view this knowledge as affection. It was data collection.
+Thomas pulled up a chair next to her desk. He took control of the mouse.
 
-Late one Thursday evening, the office was nearly empty. Only the security guard remained at the front desk. Thomas was reviewing a structural integrity report for the Alpha platform. The numbers were dense, requiring absolute focus.
+"Watch," he said. He used OCR software to extract the data, taking four minutes.
 
-He heard the scrape of a chair from the outer office. He looked up, expecting to see empty space, assuming she had left at five as usual.
+She stared at the completed spreadsheet, looking defeated. "I am very slow."
 
-Elena was still at her desk. The glow of the monitor illuminated her face in harsh blue light.
+"You don't know the tools," Thomas corrected.
 
-Thomas stood up and walked to his door. "You are working late," he observed.
-
-She looked up, startled. "The inventory list," she said, gesturing to the screen. "Rauf asked for it by tomorrow. It is... long."
-
-Thomas looked at the screen from the doorway. She was manually entering serial numbers from scanned PDFs into an Excel spreadsheet. There were hundreds of items.
-
-"You are typing them one by one," he said.
-
-"Yes."
-
-"Elena, there is OCR software on your machine. It can extract the text automatically."
-
-She looked at him blankly. "OCR?"
-
-Thomas sighed softly. He walked out of his office and pulled up a chair next to her desk. He sat down. The proximity was immediate. He could smell the faint scent of cheap soap and old paper on her clothes. He reached forward and took control of the mouse.
-
-"Watch," he said.
-
-He opened the software, fed the PDF through the extraction tool, and ported the data into the spreadsheet. He applied a quick macro to clean the formatting. The entire process took four minutes.
-
-"It is done," he said, pushing the keyboard back toward her.
-
-She stared at the completed spreadsheet. She did not look relieved. She looked defeated.
-
-"I am very slow," she said quietly. It was a statement of fact, devoid of self-pity.
-
-"You don't know the tools," Thomas corrected. "That is a training issue, not a speed issue."
-
-He stood up to return to his office, but she spoke again, her voice barely above a whisper. "Rauf says I am useless. He speaks to the others. He thinks I do not hear, or maybe he does not care."
-
-Thomas paused. This was a deviation from the system. She was introducing an emotional variable.
+She spoke again, barely above a whisper. "Rauf says I am useless. He thinks I do not hear."
 
 "Rauf is concerned with metrics," Thomas said carefully. "As long as the outputs are correct, his opinion is irrelevant."
 
-"But you fix the outputs," she said. She finally looked at him. Her eyes were tired. "I know you fix my files, Thomas."
+"But you fix the outputs," she said. She looked at him. "I know you fix my files, Thomas."
 
-It was the first time she had used his first name without the title. The omission of 'Mr.' hung in the air between them, sharp and distinct.
+The omission of his title hung in the air.
 
-He looked at her. He saw the frayed cuffs, the exhaustion, the quiet desperation that she carried like a physical weight. He saw the structure of her life—a series of precarious balances, constantly threatening to tip over.
-
-"The work gets done," he said. "That is what matters."
-
-He did not deny it. He did not offer reassurance. He simply validated the mechanism they had created.
+"The work gets done," he said.
 
 "Why?" she asked.
 
 "Because it is efficient," Thomas said.
 
-He turned and went back into his office. He closed the door slightly, leaving it cracked open. He heard her gather her things, the rustle of her coat, the soft click of the door as she left.
+He went back into his office. The next morning, a small, foil-wrapped chocolate lay beside his coffee. He placed it in his top drawer.
 
-The next morning, the coffee was on his desk as usual. But beside it lay a small, foil-wrapped square of chocolate. It was a cheap brand, the kind sold at the kiosks near the metro stations.
+The attraction grew in the negative space. It was an alignment of needs. Olesya desired the structure of a provided life; she wanted to manage a home, to belong entirely to a singular, stable unit. Thomas provided the stability, but he did so while maintaining his parallel life with Sarah.
 
-Thomas looked at it. He did not eat sweets. He placed the chocolate in his top drawer, next to the petty cash box.
+He did not view this as a contradiction. In his mind, the structural reality of his marriage to Sarah—the shared assets, the mutual independence—did not negate his deep, protective attachment to Olesya. He believed unconditional love could be distributed equally, provided the systems supporting each life were maintained flawlessly.
 
-The silent corrections continued. The money in the drawer continued. But the space between them had contracted. They moved around each other with a new, unspoken awareness. When he handed her a document, their fingers would brush, and neither would pull away immediately. When she stood near his desk, she stood closer than before.
-
-It was not a romance. It was an alignment of needs. She needed a buffer against the world; he needed a world he could easily manage.
-
-The attraction grew in the negative space—in the things they did not say, the confrontations they avoided, the failures they quietly paved over. Thomas found himself looking forward to the quiet rhythm of the office, the predictable comfort of maintaining her. It was a problem he knew exactly how to solve.
+The silence between them in the Baku office was the sound of that system calibrating.
